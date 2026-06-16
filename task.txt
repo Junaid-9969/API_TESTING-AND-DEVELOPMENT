@@ -1,0 +1,14 @@
+## 5. API Development
+
+92. Designing RESTful APIs.
+93. Using JWT for API Authentication and Authorization.
+94. Setting up API Rate Limiting.
+95. Using Postman for API Testing.
+96. Setting up API Versioning.
+97. Creating API Documentation (Swagger, Postman).
+98. Setting up Pagination and Filtering in APIs.
+99. Adding Search Functionality in APIs.
+100. Implementing CORS (Cross-Origin Resource Sharing) in APIs.
+101. Performing Input Validation in APIs.
+102. Customizing Error Handling and Response Format in APIs.
+103. Improving RESTful API Performance.
